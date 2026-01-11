@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Check-in Văn Hóa 4.0</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+
+        header {
+            background: linear-gradient(135deg, #2b7a78, #3aafa9);
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        section {
+            padding: 40px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            color: #2b7a78;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .product {
+            background: #e0f2f1;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        button {
+            background: #3aafa9;
+            border: none;
+            color: white;
+            padding: 12px 20px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        button:hover {
+            background: #2b7a78;
+        }
+
+        footer {
+            background: #17252a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Check-in Văn Hóa 4.0</h1>
+    <p>Quà lưu niệm kể chuyện bằng công nghệ AR</p>
+</header>
+
+<section>
+    <div class="card">
+        <h2>🌿 Giới thiệu dự án</h2>
+        <p>
+            “Check-in Văn Hóa 4.0” là dự án kết hợp quà lưu niệm truyền thống với
+            công nghệ thực tế tăng cường (AR), giúp du khách trải nghiệm văn hóa
+            địa phương một cách sống động và hiện đại.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>🎁 Sản phẩm tiêu biểu</h2>
+        <div class="products">
+            <div class="product">
+                <h3>Postcard AR</h3>
+                <p>Quét mã để xem video 3D danh lam thắng cảnh</p>
+            </div>
+            <div class="product">
+                <h3>Móc khóa AR</h3>
+                <p>Nhà rông – cồng chiêng Tây Nguyên</p>
+            </div>
+            <div class="product">
+                <h3>Áo thun AR</h3>
+                <p>Nhân vật dân gian & câu chuyện văn hóa</p>
+            </div>
+            <div class="product">
+                <h3>Ly sứ AR</h3>
+                <p>Phong cảnh địa phương sống động</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>📱 Trải nghiệm AR</h2>
+        <p>
+            Quét mã QR trên sản phẩm bằng ứng dụng Check-in Văn Hóa 4.0 để
+            xem mô hình 3D, video kể chuyện và bản đồ check-in.
+        </p>
+        <button onclick="alert('Tính năng AR demo sẽ được cập nhật!')">
+            Trải nghiệm thử
+        </button>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Check-in Văn Hóa 4.0 | Quảng Ngãi – Kon Tum</p>
+</footer>
+
+</body>
+</html>
